@@ -84,7 +84,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YanNotTamm&show_icons=true&theme=tokyonight&custom_title=Thama's%20GitHub%20Stats&hide_border=true&v=2" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=YanNotTamm&show_icons=true&theme=tokyonight&custom_title=Thama's%20GitHub%20Stats&hide_border=true&v=2" width="48%" />
   <img src="https://streak-stats.demolab.com?user=YanNotTamm&theme=tokyonight&hide_border=true&v=2" width="48%" />
 </p>
 

@@ -31,6 +31,7 @@
 - 🧩 Scalable System & Software Architecture
 - 🏢 Building tech solutions for small business & enterprise
 - 🤝 Open-source collaboration
+- ⚙️ Turning real-world problems into reliable systems, across web, Rust, and infrastructure
 
 <br>
 

@@ -90,12 +90,12 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=YanNotTamm&show_icons=true&theme=tokyonight&custom_title=Thama's%20GitHub%20Stats&hide_border=true&v=2" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YanNotTamm&show_icons=true&theme=tokyonight&custom_title=Thama's%20GitHub%20Stats&hide_border=true&v=2" width="48%" />
   <img src="https://streak-stats.demolab.com?user=YanNotTamm&theme=tokyonight&hide_border=true&v=2" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YanNotTamm&theme=tokyo-night&hide_border=true&area=true" width="97%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YanNotTamm&theme=tokyonight" width="97%" />
 </p>
 
 > "Every expert was once a beginner — I'm building my path step by step."
@@ -103,5 +103,5 @@
 ---
 
 <p align="center">
-  🚀 <b>Open to learning and collaboration — reach me at ryanadh97@gmail.com</b>
+  🚀 <b>Open to learning and collaboration — reach me at yannottamm@gmail.com</b>
 </p>
